@@ -109,7 +109,7 @@ Miniprojeto_Ecommerce_Heitor_BNV5/
 ├── scripts/
 │   └── setup-database.js        # Cria o banco (se necessário) e executa o schema.sql
 ├── src/
-│   ├── main.ts                  # Roteiro de demonstração executado no terminal
+│   ├── main.ts                  # Ponto de entrada: conexão + execução do roteiro
 │   ├── database.ts              # Pool de conexões, query parametrizada e transações
 │   ├── clients.ts               # Repositório de clientes
 │   ├── products.ts              # Repositório de produtos
@@ -119,7 +119,17 @@ Miniprojeto_Ecommerce_Heitor_BNV5/
 │   ├── reports.ts               # Consultas e relatórios gerenciais
 │   ├── types.ts                 # Entidades, enums, interfaces e tipos
 │   ├── validation.ts            # Validações reutilizáveis de entrada
-│   └── errors.ts                # Erros de negócio e mensagens
+│   ├── errors.ts                # Erros de negócio e mensagens
+│   └── demo/
+│       ├── index.ts             # Orquestra as seções da demonstração
+│       ├── clients-demo.ts      # Demonstração de clientes
+│       ├── products-demo.ts     # Demonstração de produtos
+│       ├── inventory-demo.ts    # Demonstração de estoque
+│       ├── orders-demo.ts       # Demonstração de pedidos e cancelamento
+│       ├── payments-demo.ts     # Demonstração de pagamentos
+│       ├── reports-demo.ts      # Demonstração dos relatórios
+│       ├── presentation.ts      # Formatação e helpers de terminal
+│       └── types.ts             # Tipos usados pelo roteiro de demonstração
 ├── .env.example                 # Modelo das variáveis de ambiente
 ├── .gitignore
 ├── package.json
@@ -350,7 +360,7 @@ npm run clean       # remove a pasta dist
 
 ## Como o `main.ts` funciona
 
-O `main.ts` é um roteiro de demonstração, não um menu interativo. Ele executa, em sequência:
+O `main.ts` é o ponto de entrada: ele conecta ao banco, chama o roteiro em `src/demo/index.ts` e encerra a conexão. O roteiro não é um menu interativo e executa, em sequência:
 
 1. conexão com o PostgreSQL;
 2. cadastro, consulta, atualização e remoção de clientes;
@@ -447,7 +457,7 @@ O projeto utiliza GitFlow simplificado:
 
 - `main`: versão estável;
 - `develop`: integração das funcionalidades;
-- branches de funcionalidade: `feat/setup`, `feat/clients`, `feat/products`, `feat/inventory`, `feat/orders`, `feat/payments`, `feat/reports`, `feat/demo`, `feat/docs`;
+- branches de funcionalidade: `feat/setup`, `feat/clients`, `feat/products`, `feat/inventory`, `feat/orders`, `feat/payments`, `feat/reports`, `feat/demo`, `feat/docs` e `docs/kanban`;
 - commits semânticos (`feat:`, `fix:`, `docs:`, `refactor:`, `chore:`).
 
 Para consultar o histórico:
