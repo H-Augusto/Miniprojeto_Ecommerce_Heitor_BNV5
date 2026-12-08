@@ -1,3 +1,20 @@
-dist
-node_modules
-package-lock.json
+# Dependências
+node_modules/
+
+# Código compilado
+dist/
+
+# Variáveis de ambiente (credenciais locais)
+.env
+
+# Arquivos de log e cobertura
+*.log
+coverage/
+
+# Configurações de editores/IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

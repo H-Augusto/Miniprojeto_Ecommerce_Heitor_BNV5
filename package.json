@@ -1,10 +1,33 @@
 {
+  "name": "virtual-store-manager",
+  "version": "1.0.0",
+  "description": "Sistema de gerenciamento de loja virtual em Node.js, TypeScript e PostgreSQL.",
+  "main": "dist/main.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/main.js"
+    "dev": "tsx src/main.ts",
+    "clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc",
+    "start": "node dist/main.js",
+    "db:setup": "node scripts/setup-database.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "postgresql",
+    "ecommerce",
+    "backend"
+  ],
+  "author": "Heitor Augusto",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
+    "@types/pg": "^8.15.5",
+    "tsx": "^4.20.6",
     "typescript": "^7.0.2"
   }
 }
