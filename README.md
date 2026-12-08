@@ -467,7 +467,9 @@ Link do vídeo: **preencher após a gravação**.
 
 ## Kanban
 
-Link do Kanban: **preencher com o link do GitHub Projects/board utilizado**.
+O board do projeto está versionado em [`docs/KANBAN.md`](docs/KANBAN.md), com as tarefas concluídas, branches utilizadas e próximos passos da entrega.
+
+Também pode ser importado para o GitHub Projects/Trello, se a instituição exigir um link externo.
 
 ## Limitações e próximos passos
 
