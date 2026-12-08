@@ -30,6 +30,7 @@ Board simples versionado junto com o projeto. Também pode ser copiado para o Gi
 | Pagamentos | Heitor Augusto | `feat/payments`, `src/payment.ts` |
 | Relatórios gerenciais com SQL relacional | Heitor Augusto | `feat/reports`, `src/reports.ts` |
 | Roteiro de demonstração no `main.ts` | Heitor Augusto | `feat/demo`, `src/main.ts` |
+| Refatoração do roteiro em módulos de demonstração | Heitor Augusto | `refactor/demo-modules`, `src/demo/` |
 | README e documentação | Heitor Augusto | `feat/docs`, `README.md` |
 | Roteiro do vídeo e decisões técnicas | Heitor Augusto | `feat/docs`, `docs/ROTEIRO_VIDEO.md` |
 
@@ -46,7 +47,9 @@ main
         ├── feat/payments
         ├── feat/reports
         ├── feat/demo
-        └── feat/docs
+        ├── feat/docs
+        ├── docs/kanban
+        └── refactor/demo-modules
 ```
 
 Cada funcionalidade foi desenvolvida em sua branch, commitada com mensagem semântica e integrada na `develop` por meio de merge. Ao final, a `develop` foi integrada na `main`.

@@ -57,7 +57,7 @@ find src database scripts docs -maxdepth 2 -type f | sort
 
 Fale:
 
-> “O código está dividido por responsabilidade. O `main.ts` só orquestra a demonstração. O `database.ts` centraliza a conexão e as transações. Cada domínio tem seu arquivo: `clients.ts`, `products.ts`, `inventory.ts`, `orders.ts`, `payment.ts` e `reports.ts`. O `types.ts` concentra classes, interfaces, enums e tipos. As validações reutilizáveis ficam em `validation.ts` e os erros de negócio em `errors.ts`.”
+> “O código está dividido por responsabilidade. O `main.ts` só conecta, chama o roteiro e encerra a conexão. O roteiro em si fica em `src/demo/`, uma seção por arquivo. O `database.ts` centraliza a conexão e as transações. Cada domínio tem seu arquivo: `clients.ts`, `products.ts`, `inventory.ts`, `orders.ts`, `payment.ts` e `reports.ts`. O `types.ts` concentra classes, interfaces, enums e tipos. As validações reutilizáveis ficam em `validation.ts` e os erros de negócio em `errors.ts`.”
 
 Destaque:
 
